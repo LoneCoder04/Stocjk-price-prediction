@@ -1,0 +1,9 @@
+{
+  "features": [
+    "Close",
+    "SMA10",
+    "EMA10",
+    "RSI"
+  ],
+  "window": 30
+}
